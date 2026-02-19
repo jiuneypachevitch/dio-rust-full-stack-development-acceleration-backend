@@ -1,0 +1,4 @@
+#[default.database.api]
+[global.databases]
+api = {url = "postgresql://api:api@localhost:5432/api"}
+
